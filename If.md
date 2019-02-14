@@ -1,6 +1,6 @@
 The "If" keyword is just easy as pie
 
-~~~
+~~~Pascal
 Program IfIsGood
 var a:integer = 1
 Begin
@@ -15,7 +15,7 @@ end
 ~~~
 
 However this works too:
-~~~
+~~~Pascal
 Program IfIsGood
 var a:integer = 1
 Begin
@@ -45,7 +45,7 @@ end
 
 
 Well and now with a few operators:
-~~~
+~~~Pascal
 Program Demo
 var a:integer=1
 Begin
