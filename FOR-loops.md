@@ -2,7 +2,7 @@ Scyndi supports FOR, FORU and FOREACH loops, although the latter is part of a pa
 
 
 Regular For-Loops may have a kind of an odd syntax in Scyndi, but it works ;)
-~~~
+~~~Pascal
 Program OneTillTen
 Begin
  For i,1,10
