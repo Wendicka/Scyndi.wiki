@@ -72,7 +72,7 @@ Void Hello()
 end
 
 Void Main()
-    PureCode "Lua",$C{HELLO}C$()"
+    PureCode "Lua","$C{HELLO}C$()"
 End
 ~~~
 - Important to note is that $C{}C$ tags must ALWAYS BE IN FULL CAPS!
