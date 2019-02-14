@@ -35,7 +35,7 @@ Yes, "==" and "=" have the same effect in Scyndi when checking a boolean express
 
 Now as you can see, Scyndi does not take brackets in the "if" statement nor the keyword "then"... This can look a bit odd to you, when you want everything in the if statement to be on one line, but as the only altnernative for a new line is the semi-colon in Scyndi, then yes your code can look like THIS:
 
-~~~
+~~~Pascal
 Program IfIsGood
 var a:integer = 1
 Begin
